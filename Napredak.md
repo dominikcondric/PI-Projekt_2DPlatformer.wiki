@@ -1,0 +1,3 @@
+# Napredak i problemi u radu
+## Scene
+Jedan od glavnih problema koji se našao na putu pri izradi projekta bila je manipulacija scenama te tranzicije između scena. Trenutno rješenja je spremanje scena u "HashMap" strukturu podataka sa imenom scene kao ključem, te listom imena scena koje se mogu pojaviti poslije trenutne scene. Nadalje se u "SceneManager" klasi provjerava ukoliko je trenutna scena gotova, te koja bi trebala biti sljedeća scena te što bi se trebalo napraviti prije same tranzicije. Ideja nije idelna, kod nije jako robustan, te je u tijeku proces smišljanja boljeg dizajna.
