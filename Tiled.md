@@ -1,2 +1,3 @@
-# O Tiledu
-test
+# Tiled
+Tiled je 2D level editor koji služi za stvaranje mapa za igru. Vrlo je jednostavan i intuitivan za koristiti te ujedno i dosta fleksibilan program. Pri stvaranju mape on pruža različite konfiguracije poput orijentacije mape, veličine mape te veličine pločica (eng. tile) izražene u pikselima. Ovisno o veličini pločica detaljnost mape može biti proizvoljna. U ovom projektu mi smo se odlučili za standardnu veličinu koja iznosi 32x32 piksela. Određivanjem veličine pločica stvara se koordinatni sustav (eng. grid) po kojem imamo slobodu kopirati i lijepiti teksture koje učitamo u Tiled pomoću setova pločica (eng. tileset). Za orijentaciju smo koristili ortogonalnu jer radimo igru koja je 2D platformer, a veličine mape variraju po potrebi. Nakon izrade da bi se koristila mapa napravljena putem Tiled-a dovoljno je samo učitati .tmx datoteku u kodu koristeći libGDX. 
+# Tiled layeri
