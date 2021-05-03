@@ -52,5 +52,5 @@ Klasa **CollisionListener** implementira **ContactListener** sučelje, kojemu je
 s razvojem aplikacije bit će dodavano više funkcionalnosti.
 
 ## WBS
-![Imgur](https://imgur.com/l94pjqZ)
+![Imgur](https://imgur.com/af2z6VL)
 ![Imgur](https://imgur.com/l94pjqZ)
