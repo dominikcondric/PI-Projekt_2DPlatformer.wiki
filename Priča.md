@@ -9,8 +9,11 @@ Osim tih kamena postoje još barem 2 moguće i više, također neki kamenovi mo�
 Iako je u svijetu to sada zaboravljeno, u kamenovima moći se nalaze duhovi(spirit) koji su zapravo izvor moći, oni su u pravilu neaktivni i u nekakvom snu.
 Ali duh Kamena moći aerove zemlje je poseban s time što je već tisučlječima zaklet na službu toj zemlji te će uvijek joj doći u pomoć ako je situacija ozbiljna, to se nije dogodilo toliko dugo da od toga više ni priče nisu ostale.
 Danas taj duh će doci u pomoc toj zemlji putem Aera, dati će mu znanje i pomoć po putu koja ce mu trebati da spasi svoju zemlju.
------ ovo do sada je generalni lore svijeta te ce biti dodavano kako radimo levele i mjenjano
------
+
+ovo do sada je generalni lore svijeta te ce biti dodavano kako radimo levele i mjenjano
+
+
+
 Prologue
 Priča počinje s scenom gdje Aero skupa s kraljem i visokim dužnosnicima prima posljednju ponudu od Cara, defacto to je ultimatum, oni će uci u vazalski odnos, predati svoj kamen te plaćati danak a zauzvrat on će iskoristiti zeleni kamen da oživi zemlju. Pošto je zemlja u takvom stanju, velika glad i neimaština, kralja dio aristokracije prisiljuje da potpiše sporazum.
 Aero se naravno ne slaže s ovime, te odlazi protestno iz prostorije.
