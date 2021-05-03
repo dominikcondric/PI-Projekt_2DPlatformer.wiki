@@ -53,4 +53,4 @@ s razvojem aplikacije bit će dodavano više funkcionalnosti.
 
 ## WBS
 ![Imgur](https://imgur.com/l94pjqZ)
-![Imgur](https://imgur.com/BFNEb7g)
+![Imgur](https://imgur.com/l94pjqZ)
