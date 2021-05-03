@@ -50,3 +50,7 @@ Klasa **Projectile** se odnosi na projektil kojeg igrač može ispucati pritisko
 ### Klasa CollisionListener
 Klasa **CollisionListener** implementira **ContactListener** sučelje, kojemu je zadatak praćenje sudara između objekata u fizičkog svijetu. To radi metodom beginContact koja provjerava kontakte između 2 tijela, te ako su jedno od ta tijela projektil ili neprijatelj pozove njihovu onHit metodu, ili ako je jedno od ta dva tijela enemy sensor hitbox onda gleda je li ga dotakao player pa potom aktivira kretanje NPCa,
 s razvojem aplikacije bit će dodavano više funkcionalnosti.
+
+## WBS
+![PERT](https://imgur.com/l94pjqZ)
+![WBS](https://imgur.com/BFNEb7g)
