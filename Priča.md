@@ -11,7 +11,7 @@ Također postoji jedna država koja je prostorno i populacijski mala ali je milt
 
 Osim tih kamena postoje još barem 2 moguće i više, također neki kamenovi moći su zaboravljeni u svijetu te se nalaze u raznim dungeonima diljem svijeta, priče za pojedine će biti smišljene po putu).
 
-#Kamen moći
+# Kamen moći
 Iako je u svijetu to sada zaboravljeno, u kamenovima moći se nalaze duhovi(spirit) koji su zapravo izvor moći, oni su u pravilu neaktivni i u nekakvom snu.
 Ali duh Kamena moći aerove zemlje je poseban s time što je već tisučlječima zaklet na službu toj zemlji te će uvijek joj doći u pomoć ako je situacija ozbiljna, to se nije dogodilo toliko dugo da od toga više ni priče nisu ostale.
 Danas taj duh će doci u pomoc toj zemlji putem Aera, dati će mu znanje i pomoć po putu koja ce mu trebati da spasi svoju zemlju.
