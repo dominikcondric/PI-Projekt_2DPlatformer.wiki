@@ -2,12 +2,13 @@
 ## Zahtjevi i ciljevi
 Cilj našeg projekta je stvoriti funkcionalnu igricu, koja će imati koherentnu priču od početka do kraja, te koja će se moći odigrati i biti cjelovita u zahtjevima koje smo postavili. Ti zahtjevi su : 
 
-* Arhitekturu koda koja će omogućiti optimizirano mijenjanje levela te dodavanje stvari(neprijatelji i ostali razni predmeti) u iste
-* Stvaranje zanimljivih 2D levela pomoću programa Tiled u kojima će biti zabavno, ali i donekle i zahtjevno igrati
-* Karakteriziranje i modeliranje glavnog lika naše igre, koje će imati razne moći i bit će lagan i intuitivan za kontroliranje
-* Osmišljavanje umjetne inteligencije u neprijateljima koji će tako oživiti igru i napraviti je zahtjevnijom i zabavnijom
-* Animirati sve entitete
-* Priča koja će imati više završetaka
+1. Arhitekturu koda koja će omogućiti optimizirano mijenjanje levela te dodavanje stvari(neprijatelji i ostali razni predmeti) u iste
+2. Stvaranje zanimljivih 2D levela pomoću programa Tiled u kojima će biti zabavno, ali i donekle i zahtjevno igrati
+3. Karakteriziranje i modeliranje glavnog lika naše igre, koje će imati razne moći(pucanje projektila, udaranje mačem) i bit će lagan i intuitivan za kontroliranje
+4. Karakteriziranje i modeliranje zanimljivih neprijatelja
+5. Osmišljavanje umjetne inteligencije u neprijateljima koja će reagirati na igrača i dobro s njime komunicirati
+6. Animirati sve entitete 
+7. Priča koja će imati više završetaka
 
 Prvo što smo odlučili napraviti u projektu je koristiti LibGDX okruženje koje sadrži sve potrebne klase, sučelja te komunikaciju s OpenGl-om većinski obavlja za nas.
 Između prve i druge kontrolne zadaće radili smo na tome da razdijelimo kod na modularne cjeline, kako bi svatko mogao raditi na svom dijelu koda i implementirati u igricu bez diranja drugih dijelova igrice. Time smo znatno olakšali budući posao i postavili odlične temelje za daljnje razvijanje igre. To smo napravili pomoću sljedećih klasa. Klasa koju smo naslijedili iz LibGDX okruženja je **Game**, a sučelja su : **Screen**, **Disposable**, **ContactListener**. Nadalje, smo koristili neke pakete od LibGDX-a, poput **graphics** koji komunicira s OpenGl-om, **box2D** koji simulira 2D fiziku, **math** za matematičke problema te **utils**, koji sadrži razne pomoćne metode. Oni su nam uvelike olakšali svaki dio razvijanja. Također smo koristili Tiled aplikaciju za konstruiranje levela, što nam je uvelike olakšalo taj dio posla i omogućio da se fokusiramo na bitne dijelove dizajniranja levela. Sve o Tiled-u je opisano tu [link](https://github.com/dominikcondric/PI-Projekt_2DPlatformer/wiki/Tiled).
