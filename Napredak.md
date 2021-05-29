@@ -6,3 +6,9 @@ Problem nije toliko kompleksan, no svejedno je tražio dosta istraživanja po fo
 
 ## Usklađivanje koordinatnog sustava, kamere te fizike
 Budući da Box2D okruženje za implementaciju fizike izračunava fiziku tako da pomiče tijela u odnosu na jednu jedinicu koordinatnog sustava, a naše mape su izrazito velike, bilo je potrebno prilagoditi rendering mapa i likova u toliko da su u skladu za fizikom koja se izvodi u Box2D-u. Nakon nekoliko različitih pokušaja rješavanja ovog problema, korištenja _pixel-per-meter_ skaliranja i eksperimentiranja za različitim vrijednostima, rješenje smo pronašli u podešavanju _unit scale_-a pri renderiranju mape tako da manipulacijama kamere dobijemo da je svaka pločica mape veličine 1x1 umjesto 32x32 jedinica koordinatnog sustava. Samim time ne moramo skalirati lika i sve ostale entitete prema mapi već prilagođavamo mapu ostatku scene.
+
+## Osvijetljenje scene
+Za osvjetljenje scene koristimo Box2DLight koji je direktno povezan za Box2D knjižnicom za izvođenje fizike. Sve što je potrebno da bi osvijetljenje radilo je instancirati RayHandler objekt koji izvodi izračune potrebne za sjenčanje, te dodavati svjetlosne izvore različitih tipova(točkasti, stožac...). Unutar render metode se pozivaju RayHandler.updateAndRender() metoda te Ray.Handler.setProjectionMatrix() te knjižnica dalje sve odrađuje sama.
+
+## Sustav skriptiranja animacija
+Potreba za kreiranjem sustava koji će na temelju skripte pokrenuti animaciju pojavila se kod interakcije lika sa svijetom, primjerice kada lik otvori škrinju i pokupi ono što se u njoj nalazilo. Problem je riješen kreiranje SceneAnimation klase iz koje se potom naslijedi animacija sa specificiranim redoslijedom izvođenja koju se poziva i Entity.update() metode. Unutar ažuriranja scene animacija se izvršava sve dok ne dostigne svoj cilj odnosno dok metoda SceneAnimation.isFinished() ne vrati potvrdnu vrijednost.
