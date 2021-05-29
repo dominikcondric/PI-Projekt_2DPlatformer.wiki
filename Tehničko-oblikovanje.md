@@ -44,12 +44,18 @@ Klasa **Player** je zadužena za stvaranje igrača, njegove animacije, te omogu�
 ### Klasa Enemy
 Klasa **Enemy** nije još dovršena, no za sada većinu metoda ima slično kao **Player** klasa. Dodano je da samostalno prati igrača određenom brzinom te metodom onHit kada je uvjet zadovoljen u klasi **CollisionListener**, oduzimaju mu se životni bodovi, te kada je na 0 postavljen je za uništenje, također mu je dodan dodatni hitbox koji je senzor kojim aktiviramo Enemy-a.
 
-### Klasa Projectile
-Klasa **Projectile** se odnosi na projektil kojeg igrač može ispucati pritiskom na slovo f. Dodijeljena mu je animacija vatrene kugle i kada se pritisne f projektil se stvori desno ili lijevo od igrača s obzirom na kojoj strani smo ispucali, te putuje brzinom dok ne udari u neki fizički objekt nakon čega nestaje. Metode su mu slične klasi **Player**, samo prilagođene, te naravno nema mogućnosti ručnog pomicanja od strane korisnika kao što se može igrač. Dodana je onHit metoda koja postavi projektil za uništenje.
+### Klasa Fireball
+Klasa **Fireball** se odnosi na projektil kojeg igrač može ispucati pritiskom na slovo f. Dodijeljena mu je animacija vatrene kugle i kada se pritisne f projektil se stvori desno ili lijevo od igrača s obzirom na kojoj strani smo ispucali, te putuje brzinom dok ne udari u neki fizički objekt nakon čega nestaje. Metode su mu slične klasi **Player**, samo prilagođene, te naravno nema mogućnosti ručnog pomicanja od strane korisnika kao što se može igrač. Dodana je onHit metoda koja postavi projektil za uništenje.
 
 ### Klasa CollisionListener
 Klasa **CollisionListener** implementira **ContactListener** sučelje, kojemu je zadatak praćenje sudara između objekata u fizičkog svijetu. To radi metodom beginContact koja provjerava kontakte između 2 tijela, te ako su jedno od ta tijela projektil ili neprijatelj pozove njihovu onHit metodu, ili ako je jedno od ta dva tijela enemy sensor hitbox onda gleda je li ga dotakao player pa potom aktivira kretanje NPCa,
 s razvojem aplikacije bit će dodavano više funkcionalnosti.
+
+## Klasa SceneAnimation
+Klasa **SceneAnimation** koristi se za skriptno animiranje scena. Potrebno ju je naslijediti te implementirati animate() metodu u kojoj se izvodi sekvenca događaja dok se animacija ne izvrši.
+
+## Klasa Hud
+Klasa **Hud** predstavlja sučelje koje informira igrača o statistikama glavnog lika te pruža grafičko sučelje za izbornik prilikom pauziranja igre. Također je u planu iskoristiti klasu za dijaloške okvire kako bi korisniku prenijeli priču unutar igre. Dok je igra pokrenuta vidljiv je život lika predstavljen sa _ProgressBar_ klasom te mogućnosti glavnog lika sa njihovim pripadajućim _cooldown_-ovima predstavljenim sa _Image_ i _Label_ klasama. Pritiskom na _Escape_ tipku, pozadina se prigušuje te se prikazuje izbornik s kojim se može interaktirati te izaći ili nastaviti igru.
 
 ## WBS
 ![Imgur](https://imgur.com/af2z6VL)
