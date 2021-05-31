@@ -6,4 +6,4 @@ Naravno, možemo imati više slojeva iste vrste i različitih naziva kako bi raz
 # Osvjetljenje
 Kod dodavanja izvora svjetla, u Tiled-u smo animirali vatru kako bi gorenje bilo realistično. Baklje smo svrstali u zaseban tile layer, a sam plamen u zaseban object layer kako bi u kodu mogli dohvatiti točne koordinate na mapi koje predstavljaju točku širenja svjetlosti. Nakon definiranja točki širenja svjetlosti putem object layer-a u kodu ga zatim dohvatimo te odredimo jačinu i boju svijetla.
 # Izrada animacija
-Tiled nudi mogućnost izrade animacija na način da se odabere više uzoraka koji će se izmjenjivati u kratkom roku. Za svaki uzorak može se odabrati koliko će se vremena prikazivat (u milisekundama) dok se ne prijeđe na slijedeći. Na taj način smo animirali gorenje vatre i rotaciju coina.
+Tiled nudi mogućnost izrade animacija na način da se odabere više uzoraka koji će se izmjenjivati u kratkom roku. Za svaki uzorak može se odabrati koliko će se vremena prikazivati (u milisekundama) dok se ne prijeđe na slijedeći. Na taj način smo animirali gorenje vatre i rotaciju coina.
