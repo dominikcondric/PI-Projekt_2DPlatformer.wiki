@@ -3,7 +3,7 @@ Tiled je 2D level editor koji služi za stvaranje mapa za igru. Vrlo je jednosta
 # Tiled layeri
 Slojevi (eng. layers) u Tiledu služe kako bi svrstali različite dijelove u kategorije. Koristili smo dvije vrste slojeva - objektni sloj (eng. object layer) i sloj pločica (eng tile layer). Sloj pločica koristimo kako bi vizualno prikazali elemente na mapi. Svaki sloj ima svoju visinu i promjenom iste možemo određivati koji će elementi biti ispred a koji iza. Također, sloj pločica omogućuje da pločicu rotiramo i zrcalimo. Međutim, on pokazuje elemente samo vizualno, a ne predstavlja ih kao objekte koji bi mogli stvarati koliziju. Zato za potrebe određivanja kolizija koristimo objektni sloj. U objektni sloj svrstamo sve elemente koji su nam bitni za fiziku igre.
 Naravno, možemo imati više slojeva iste vrste i različitih naziva kako bi razlikovali njihove uloge.
-# Osvjetljnje
-Kod dodavanja izvora svjetla, u Tiled-u smo animirali vatru kako bi gorenje bilo realistično. Baklje smo svrstali u zaseban tile layer, a sam plamen u zaseban object layer kako bi u kodu mogli dohvatiti točne koordinate na mapi koje predstavljaju točku širenja svjetlosti.
+# Osvjetljenje
+Kod dodavanja izvora svjetla, u Tiled-u smo animirali vatru kako bi gorenje bilo realistično. Baklje smo svrstali u zaseban tile layer, a sam plamen u zaseban object layer kako bi u kodu mogli dohvatiti točne koordinate na mapi koje predstavljaju točku širenja svjetlosti. Nakon definiranja točki širenja svjetlosti putem object layer-a u kodu ga zatim dohvatimo te odredimo jačinu i boju svijetla.
 # Izrada animacija
-Tiled nudi mogućnost izrade animacija na način da se odabere više uzoraka koji će se izmjenjivati u kratkom roku. Na taj način smo animirali gorenje vatre i rotaciju coina.
+Tiled nudi mogućnost izrade animacija na način da se odabere više uzoraka koji će se izmjenjivati u kratkom roku. Za svaki uzorak može se odabrati koliko će se vremena prikazivat (u milisekundama) dok se ne prijeđe na slijedeći. Na taj način smo animirali gorenje vatre i rotaciju coina.
