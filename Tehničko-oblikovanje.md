@@ -42,7 +42,18 @@ Klasa **Entity** je apstraktna klasa namijenjena za nasljeđivanje od raznih kla
 Klasa **Player** je zadužena za stvaranje igrača, njegove animacije, te omogućuje kontrolu od strane korisnika. U svojem konstruktoru postavlja teksturu za igrača, te puni polja okvira za animacije koristeći TextureRegion, TextureAtlas i Animation klase. Slike iz kojih izvlačimo određene okvire za određene radnje(trčanje, skakanje) smo stvorili koristeći GDXTexturePacker aplikaciju koja napravi datoteku s lokacijama slika i njihovim veličinama čime ih je lako dodati u polja okvira. U svojoj addToWorld metodi stvara fizičko tijelo i njegovu veličinu. U update metodi provjerava za ulaz s tipkovnice čime se lik pomiče u svijetu ili puca projektil. Animacije rade tako da imamo Enum sa stanjima lika, pomoću kojih onda postavljamo pravu animaciju za pravo stanje.
 
 ### Klasa Enemy
-Klasa **Enemy** nije još dovršena, no za sada većinu metoda ima slično kao **Player** klasa. Dodano je da samostalno prati igrača određenom brzinom te metodom onHit kada je uvjet zadovoljen u klasi **CollisionListener**, oduzimaju mu se životni bodovi, te kada je na 0 postavljen je za uništenje, također mu je dodan dodatni hitbox koji je senzor kojim aktiviramo Enemy-a.
+Klasa **Enemy** je apstraktna klasa koja enkapsulira sve različite neprijatelje(za sada su to Slime i Ranged Guard). Ona sadrži primarno apstraktne metode ali i par metoda koje ce biti korištene u svim Enemy podklasama(kao npr. getDirection()).
+Dodan je dodatni senzor hitbox, te funkcije za kretanje u smjerovima koje su dinamičke(vrjednosti brzine kretnje i velicina senzora se mogu mjenjati u samim podklasama).
+
+### Klasa Slime
+Klasa **Slime** je većinom dovršena, u njoj je implementiran kompletno jedan od neprijatelja koji se pojavljuje u ranijim levelima igre. Slime je klasični low level enemy u ovakvim tipovima igre.
+Slime ima implementirani pathfinding, on prati playera kada mu uđe u vision senzor, te ga prati onda dok god nece pasti ako bude dalje pratio playera.
+To je implementirano putem 2 varijable contactsLeft i contactsRight koje se inkrementiraju svaki put kada dva edgeboxa s donje ljeve i desne strane dotaknu dio platforme te se dekrementiraju kada taj kontakt zavrsi, ukoliko nema vise kontakata onda se slime nece kretati dalje u tom smjeru i postati ce neaktivan.
+Također je implementirano da ako dotakne Playera on ce playeru sniziti HP, te ako ga player napadne poziva se onhit() metoda koja slimeu snizava HP, ako je HP=0 onda ga se uništava(postavlja se settodestroy()).
+
+### Klasa RangedGuard
+Klasa **RangedGuard** implementira neprijatelja, čuvara koji patrolira ljevo desno dok ne dođe do zida ili ruba pa se okrene i krece natrag, pathfinding sistem na koji ovo funkcionira je sličan kao kod Slime klase s dodatkom 2 senzor edgeboxa koji gledaju za kontakte s zidovima.
+Kada player ude u vision guard se okrene prema playeru i puca arrow sa određenim cooldown. U buducnosti ce biti implementiran da ide direktno prema playeru a ne samo ljevo ili desno. 
 
 ### Klasa Fireball
 Klasa **Fireball** se odnosi na projektil kojeg igrač može ispucati pritiskom na slovo f. Dodijeljena mu je animacija vatrene kugle i kada se pritisne f projektil se stvori desno ili lijevo od igrača s obzirom na kojoj strani smo ispucali, te putuje brzinom dok ne udari u neki fizički objekt nakon čega nestaje. Metode su mu slične klasi **Player**, samo prilagođene, te naravno nema mogućnosti ručnog pomicanja od strane korisnika kao što se može igrač. Dodana je onHit metoda koja postavi projektil za uništenje.
